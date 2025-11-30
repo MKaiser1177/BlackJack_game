@@ -1,0 +1,49 @@
+body {
+    background-image: url("casino2.avif");
+    background-size: cover;
+    background-position: contain; 
+    background-repeat: no-repeat;     
+    background-position: center; 
+    background-attachment: fixed;
+}
+
+h1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 58px;
+    font-weight: bold;
+    text-align: center;
+    color: goldenrod;
+    text-decoration: underline;
+    
+}
+
+#message-el {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 40px;
+    color: black;
+    font-style: oblique;
+    text-align: center;
+    font-style: italic;
+}
+
+p {
+    font-style:normal;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    color:red;
+    font-size: 36px;
+    font-weight: bold
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 24px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: goldenrod;
+    color: blue;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
